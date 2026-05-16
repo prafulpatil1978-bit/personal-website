@@ -1,0 +1,106 @@
+{
+  "name": "Prafulla Patil",
+  "title": "Associate Director of Operations | Pharmaceutical Manufacturing",
+  "summary": "Seasoned and results-driven Associate Director of Operations with a distinguished track record in leading both manufacturing and technical operations for API and oral solid dosage (OSD) pharmaceutical facilities. Expertise in end-to-end production management, new product introductions, technology transfers, process optimization, and regulatory compliance. Adept at driving strategic initiatives, digital transformation, and cross-functional collaboration. Well-versed in global regulatory compliance and audit management, having successfully led inspections from USFDA, EMEA, ANVISA, PMDA, Russian Agency, Korean FDA, and multiple customer audits.",
+  "contact": {
+    "email": "your.email@example.com",
+    "linkedin": "https://www.linkedin.com/in/your-profile"
+  },
+  "photo": "data/photo.jpg",
+  "expertise": [
+    "Pharmaceutical Manufacturing",
+    "Environment & Safety Compliance",
+    "Operational Excellence",
+    "Supply Chain & Logistics",
+    "cGMP Compliance",
+    "Staff Management & Development",
+    "Six Sigma & Lean Methodologies",
+    "Team Management",
+    "Production Planning",
+    "Process & Continuous Improvement",
+    "Technology Transfer",
+    "Resource Management",
+    "Site Compliance Readiness",
+    "Regulatory Audit Management",
+    "CAPEX Project Management",
+    "Technical Operations"
+  ],
+  "skills": {
+    "technical": [
+      "Lean Six Sigma (Green Belt)",
+      "Statistical Programs: Minitab, SPSS, JMP",
+      "Quality Systems: SIPAT, TrackWise, Veeva, RMS, IPI, QDOC, MEDS",
+      "Inventory Systems: MFG PRO, SAP, DATA3",
+      "Productivity: Mindjet MindManager, Microsoft Project",
+      "DCS Control Systems",
+      "MES / e-Shopfloor Implementation"
+    ],
+    "soft": [
+      "Tenacious & Resilient",
+      "Strategic Direction",
+      "Problem Solving",
+      "Adaptability",
+      "Attentive Communication",
+      "Proactive Work Ethic",
+      "Professional Relationship Building"
+    ],
+    "tools": [
+      "Minitab", "SPSS", "JMP", "SAP", "Veeva", "TrackWise", "Microsoft Project"
+    ]
+  },
+  "experience": [
+    {
+      "role": "Associate Director of Manufacturing, API Operations",
+      "company": "MSD Singapore",
+      "period": "Nov 2024 – Present",
+      "achievements": [
+        "Leading API manufacturing operations and driving operational excellence across the facility",
+        "Ensuring full regulatory compliance and readiness for global health authority inspections"
+      ]
+    },
+    {
+      "role": "Associate Director of Manufacturing, ExM Quality",
+      "company": "MSD External Manufacturing",
+      "period": "Mar 2025 – Present",
+      "achievements": [
+        "Responsible for overall quality oversight of two API external manufacturer plants",
+        "Ensuring compliance standards and quality metrics across external manufacturing partners"
+      ]
+    },
+    {
+      "role": "Associate Director of Manufacturing, OSD Operations",
+      "company": "MSD Singapore",
+      "period": "Jul 2020 – Nov 2024",
+      "achievements": [
+        "Led a 60-member manufacturing team, implementing world-class supplier initiatives, value chain mapping, and lean manufacturing strategies",
+        "Successfully navigated site operations through inspections by USFDA, EMEA, ANVISA, PMDA, Russian Agency, Korean FDA, and multiple customer audits",
+        "Improved operational availability from 60% to 85% through capacity enhancement initiatives in Fluid Bed Granulation, Compression, and Film Coating",
+        "Enabled a 175% production volume increase without additional resources",
+        "Maintained zero loss-time and recordable safety events over three years",
+        "Led successful process fits for six new products with in-depth capacity and financial evaluations",
+        "Pioneered digital advancements including DCS control systems, e-Shopfloor, and MES MBRs"
+      ]
+    },
+    {
+      "role": "Associate Director of Technical Operations",
+      "company": "MSD Singapore",
+      "period": "Aug 2015 – Jul 2020",
+      "achievements": [
+        "Led technical operations team covering equipment qualifications, validation, cleaning, change management, deviation management, and process robustness",
+        "Accountable for technical function of MSD Singapore Pharmaceutical Facility"
+      ]
+    },
+    {
+      "role": "Process Engineer & Senior Specialist, Technical Operations",
+      "company": "MSD Singapore",
+      "period": "Oct 2007 – Jul 2015",
+      "achievements": [
+        "Led transfer and commercial startup of five new products integrating lean six sigma principles",
+        "Managed additional process train qualification enabling a 100% increase in production demand",
+        "Achieved 50% reduction in FBGD cleaning cycle time and improved Januvia yield by 1%",
+        "Directed qualification of Thermal Protection Shipment delivering annual cost savings of $2MM",
+        "Certified Lean Six Sigma Green Belt for Process Robustness"
+      ]
+    }
+  ]
+}
